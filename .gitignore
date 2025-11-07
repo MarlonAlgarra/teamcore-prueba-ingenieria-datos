@@ -1,0 +1,62 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+logs/
+*.log
+
+# Data
+data/
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# Python packaging
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.whl
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Docker
+*.dockerfile
+docker-compose.override.yml
+**/__pycache__/
+
+# Airflow temporary
+airflow/__pycache__/
+airflow/.env
+
+# ETL data / temp files
+etl/__pycache__/
+etl/data/
+etl/tmp/
+etl/output/
+etl/logs/
+
+# SQL outputs
+sql/output/
