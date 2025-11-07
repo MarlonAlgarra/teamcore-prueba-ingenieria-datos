@@ -179,3 +179,7 @@ Permite continuar o reintentar sin reprocesar todo el archivo.
 Balance ideal entre tamaño y velocidad de lectura.
 1. **Agrupación horaria** 
 Reduce cardinalidad y mejora consultas analíticas.
+
+## Aclaración gitignore:
+
+Se incluyeron en las carpetas de logs y data documentadas en la estructura en el gitignore, pues allí se encuentran los archivos que se descargan después de la ejecución de los piplines, que son bastante pesados. 
